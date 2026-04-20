@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+</head>
+
+<body>
+  <h1 id="title">Movies and TV Shows Survey</h1>
+  <p id="description">Let us know about your favourite movies and TV shows</p>
+
+  <form id="survey-form">
+
+    <label for="name" id="name-label">Name</label>
+    <input id="name" type="text" name="name" required placeholder="Please enter your name">
+
+    <label for="email" id="email-label">Email</label>
+    <input id="email" type="email" name="email" required placeholder="Please enter your email">
+
+    <label for="number" id="number-label">Age</label>
+    <input id="number" type="number" name="age" min="10" max="100" required placeholder="Please enter your age">
+
+    <p>Which do you prefer?</p>
+    <select id="dropdown" name="preference">
+      <option value="movies">Movies</option>
+      <option value="tvshows">TV Shows</option>
+    </select>
+
+    <p>Do you spend much time on movies and TV shows?</p>
+    <label><input type="radio" name="time" value="no"> No</label>
+    <label><input type="radio" name="time" value="yes"> Yes</label>
+
+    <p>Do you prefer going out or staying home watching TV?</p>
+    <label><input type="radio" name="prefer" value="home"> Home</label>
+    <label><input type="radio" name="prefer" value="out"> Going out</label>
+
+    <p>What is your favourite genre?</p>
+    <label><input type="checkbox" name="genre" value="action"> Action</label>
+    <label><input type="checkbox" name="genre" value="fantasy"> Fantasy</label>
+    <label><input type="checkbox" name="genre" value="drama"> Drama</label>
+    <label><input type="checkbox" name="genre" value="comedy"> Comedy</label>
+
+    <br><br>
+    <textarea name="favourites" placeholder="Type some of your favourite movies and TV shows"></textarea>
+
+    <br><br>
+    <button id="submit" type="submit">Submit Form</button>
+
+  </form>
+</body>
+</html>
